@@ -24,6 +24,7 @@ exclude:
   - LICENSE
   - CNAME
   - .gitignore
+  - docs
 
 plugins:
   - jekyll-sitemap
