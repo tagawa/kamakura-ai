@@ -10,6 +10,157 @@ permalink: /ja/events/
 
 ## 今後の予定
 
+### AIに取り組む時間@鎌倉（2026年12月〜2027年1月）
+
+自分のための学びの時間です。AIについて調べ、考え、試してみる。旅する仕事場でもくもくと、AIについて自由に取り組む2時間です。使用するAIは人それぞれ。セミナーやレクチャーではありません。
+
+{:.event-facts}
+日時
+: 2026年12月10日(木)・2027年1月14日(木)・1月28日(木) 全日 17:00-19:00（16:30より入場可能）
+
+会場
+: [鎌倉・旅する仕事場 西口ラウンジ](https://tabikamakura.com/)
+: 鎌倉市御成町11-2 ヤノヤビル2F / JR鎌倉駅西口 徒歩1分 / [地図](https://maps.apple.com/?address=11-2,%20Onarimachi,%20Kamakura,%20Kanagawa,%20Japan%20248-0012&ll=35.318887,139.549701&q=11-2,%20Onarimachi)
+: 行き方: 鎌倉駅西口改札を出て左へ。ファミリーマート前の横断歩道を渡って右へ進むと、味噌dining cotokama のビルの2Fです。
+
+費用
+: 無料
+
+持ち物
+: PC、電源、必要な機材・資料など。飲食持込自由。
+
+主催
+: 鎌倉・旅する仕事場
+
+参加
+: AIを使っている方、AIに興味のある方、どなたでもご参加いただけます。当日参加も可能です（人数が多い場合は締め切ることがあります）。[お申し込みはこちら](https://tabikamakura.com/kamakura_ai.html)。
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "AIに取り組む時間@鎌倉",
+  "description": "自分のための学びの時間。AIについて調べ、考え、試してみる。",
+  "startDate": "2026-12-10T17:00:00+09:00",
+  "endDate": "2026-12-10T19:00:00+09:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "inLanguage": "ja",
+  "image": [
+    "https://kamakura.ai/assets/events/kamakura-ai-night_banner3.webp"
+  ],
+  "location": {
+    "@type": "Place",
+    "name": "鎌倉・旅する仕事場 西口ラウンジ",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "248-0012",
+      "addressRegion": "神奈川県",
+      "addressLocality": "鎌倉市",
+      "streetAddress": "御成町11-2 ヤノヤビル2F",
+      "addressCountry": "JP"
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "鎌倉・旅する仕事場",
+    "url": "https://tabikamakura.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://tabikamakura.com/kamakura_ai.html"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "AIに取り組む時間@鎌倉",
+  "description": "自分のための学びの時間。AIについて調べ、考え、試してみる。",
+  "startDate": "2027-01-14T17:00:00+09:00",
+  "endDate": "2027-01-14T19:00:00+09:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "inLanguage": "ja",
+  "image": [
+    "https://kamakura.ai/assets/events/kamakura-ai-night_banner3.webp"
+  ],
+  "location": {
+    "@type": "Place",
+    "name": "鎌倉・旅する仕事場 西口ラウンジ",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "248-0012",
+      "addressRegion": "神奈川県",
+      "addressLocality": "鎌倉市",
+      "streetAddress": "御成町11-2 ヤノヤビル2F",
+      "addressCountry": "JP"
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "鎌倉・旅する仕事場",
+    "url": "https://tabikamakura.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://tabikamakura.com/kamakura_ai.html"
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Event",
+  "name": "AIに取り組む時間@鎌倉",
+  "description": "自分のための学びの時間。AIについて調べ、考え、試してみる。",
+  "startDate": "2027-01-28T17:00:00+09:00",
+  "endDate": "2027-01-28T19:00:00+09:00",
+  "eventStatus": "https://schema.org/EventScheduled",
+  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+  "inLanguage": "ja",
+  "image": [
+    "https://kamakura.ai/assets/events/kamakura-ai-night_banner3.webp"
+  ],
+  "location": {
+    "@type": "Place",
+    "name": "鎌倉・旅する仕事場 西口ラウンジ",
+    "address": {
+      "@type": "PostalAddress",
+      "postalCode": "248-0012",
+      "addressRegion": "神奈川県",
+      "addressLocality": "鎌倉市",
+      "streetAddress": "御成町11-2 ヤノヤビル2F",
+      "addressCountry": "JP"
+    }
+  },
+  "organizer": {
+    "@type": "Organization",
+    "name": "鎌倉・旅する仕事場",
+    "url": "https://tabikamakura.com/"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "JPY",
+    "availability": "https://schema.org/InStock",
+    "url": "https://tabikamakura.com/kamakura_ai.html"
+  }
+}
+</script>
+
+
+## 過去
+
 ### AIに取り組む時間@鎌倉（2026年10月〜11月）
 
 自分のための学びの時間です。AIについて調べ、考え、試してみる。旅する仕事場でもくもくと、AIについて自由に取り組む2時間です。使用するAIは人それぞれ。セミナーやレクチャーではありません。
@@ -32,7 +183,7 @@ permalink: /ja/events/
 : 鎌倉・旅する仕事場
 
 参加
-: AIを使っている方、AIに興味のある方、どなたでもご参加いただけます。当日参加も可能です（人数が多い場合は締め切ることがあります）。[お申し込みはこちら](https://tabikamakura.com/kamakura_ai.html)。
+: 当日参加も可能でした。
 
 <script type="application/ld+json">
 {
@@ -238,8 +389,6 @@ permalink: /ja/events/
   }
 }
 </script>
-
-## 過去
 
 ### AIに取り組む時間@鎌倉（2026年9月）
 

@@ -10,6 +10,32 @@ permalink: /en/events/
 
 ## Upcoming
 
+### AI Study Time @ Kamakura (December 2026 to January 2027)
+
+A self-directed learning session: research, think through, and try out AI on your own terms. Two hours of quiet work, whatever tools you use. Not a seminar or lecture.
+
+{:.event-facts}
+Dates
+: Thursday 10 December 2026, Thursday 14 and 28 January 2027, 17:00-19:00 (doors from 16:30)
+
+Venue
+: [Kamakura Tabisuru Shigotoba, West Exit Lounge](https://tabikamakura.com/) (Onarimachi 11-2, Yanoya Bldg 2F, Kamakura / 1 min from JR Kamakura Station west exit)
+: Getting there: from the west exit ticket gates, turn left and cross at the FamilyMart crossing, then go right. It's on 2F of the building with the Miso dining cotokama restaurant.
+
+Cost
+: Free
+
+Bring
+: Laptop, power supply, whatever materials you need. Food and drink welcome.
+
+Host
+: Kamakura Tabisuru Shigotoba
+
+Joining
+: Open to anyone using or curious about AI. Walk-ins welcome, though places may close if numbers are high. [Sign up here](https://tabikamakura.com/kamakura_ai.html).
+
+## Previously
+
 ### AI Study Time @ Kamakura (October to November 2026)
 
 A self-directed learning session: research, think through, and try out AI on your own terms. Two hours of quiet work, whatever tools you use. Not a seminar or lecture.
@@ -31,9 +57,7 @@ Host
 : Kamakura Tabisuru Shigotoba
 
 Joining
-: Open to anyone using or curious about AI. Walk-ins welcome, though places may close if numbers are high. [Sign up here](https://tabikamakura.com/kamakura_ai.html).
-
-## Previously
+: Walk-ins welcome.
 
 ### AI Study Time @ Kamakura (September 2026)
 
