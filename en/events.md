@@ -34,6 +34,10 @@ Host
 Joining
 : Open to anyone using or curious about AI. Walk-ins welcome, though places may close if numbers are high. [Sign up here](https://tabikamakura.com/kamakura_ai.html).
 
+### More events in Kamakura
+
+For festivals, markets, exhibitions and more, see [what's on in Kamakura](https://shonannews.com/areas/kamakura/whats-on/) on Shonan News, our English digest of local news.
+
 ## Previously
 
 ### AI Study Time @ Kamakura (October to November 2026)
