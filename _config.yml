@@ -20,7 +20,7 @@ defaults:
 
 exclude:
   - README.md
-  - CLAUDE.md
+  - AGENTS.md
   - LICENSE
   - CNAME
   - .gitignore
